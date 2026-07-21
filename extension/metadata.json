@@ -1,0 +1,9 @@
+{
+  "uuid": "gnome-screen-lighting@yuri12344.github.com",
+  "name": "GNOME Screen Lighting",
+  "description": "Adds brightness sliders for external displays without replacing GNOME's native laptop brightness control.",
+  "shell-version": ["46"],
+  "version": 1,
+  "version-name": "1.0.0",
+  "url": "https://github.com/yuri12344/gnome-screen-lighting"
+}
